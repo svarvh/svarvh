@@ -7,10 +7,6 @@
 
 - 👯 I’m looking to collaborate on **AI Agents, Machine Learning & Open Source**
 
-- 📫 How to reach me **svarvh@gmail.com**
-
-- ⚡ Fun fact **I enjoy turning ideas into AI-powered applications and learning new technologies every day.**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/svarvh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="svarvh" height="30" width="40" /></a>
