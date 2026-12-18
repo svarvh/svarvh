@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm sparsh</h1>
-<h3 align="center">A passionate Computer Science student from India, building AI/ML & Cloud projects.</h3>
+<h3 align="center">A Computer Science student, building AI/ML & Cloud projects.</h3>
 
 - 🔭 I’m currently working on **Machine Learning Projects**
 
